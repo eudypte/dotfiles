@@ -29,8 +29,8 @@ option_as_alt = "OnlyLeft"
 
 
 [window.padding]
-x = 18
-y = 16
+x = 12
+y = 10
 
 [general]
 live_config_reload = true

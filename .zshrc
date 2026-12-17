@@ -10,6 +10,7 @@ alias cdsch='cd ~/Documents/code/sch/'
 export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk-21.0.2.jdk/Contents/Home/"
 export PATH=$PATH:$JAVA_HOME/bin
 export PATH=${PATH}:/usr/local/mysql/bin
+export BAT_THEME="ansi"
 
 alias l='lsd -la'
 alias ls='lsd -la'
